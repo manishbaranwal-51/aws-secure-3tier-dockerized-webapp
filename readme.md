@@ -36,7 +36,7 @@ Not publicly accessible
 
 Accessible only from backend security group
 
-🌐 Architecture Flow
+</code> 🌐 Architecture Flow
 
 User
   ↓
@@ -115,4 +115,5 @@ Secure environment variable management
 OAuth integration in cloud
 
 Debugging container networking issues
+
 
